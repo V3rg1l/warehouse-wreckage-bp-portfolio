@@ -1,47 +1,44 @@
 # Warehouse Wreckage (Study) — UE5 Blueprints (no assets)
 
-**Resumo:** protótipo simples em primeira pessoa: lançar “cannonballs” e derrubar objetos em um galpão.  
-Projeto usado no curso para praticar **Blueprints**, **física por massa**, **materiais** e **iluminação**.
+**Resumo:** protótipo em primeira pessoa: lançar “cannonballs” e derrubar objetos num armazém (Warehouse).  
+Primeira parte do curso: prática de **Blueprints**, **física por massa**, **materiais** e **iluminação**.
 
 ## O que foi implementado
 - **Blueprints-only** (sem C++ nesta fase).
-- Conceitos: Branch/Comparisons, variáveis, funções/eventos, organização em **Level Blueprint**.
+- Conceitos: Branch/Comparisons, variáveis, funções/eventos, organização no **Level Blueprint**.
 - **Física**: Simulate Physics + Mass (interação com projéteis).
-- **Materiais/Iluminação**: ajuste de materiais e luz para feedback.
-- **Input**: controle em primeira pessoa e disparo de projéteis.
+- **Materiais/Iluminação**: ajustes básicos para feedback.
+- Input em primeira pessoa (mover/olhar/disparar projétil).
 
-## Blueprints/itens usados no estudo
-> (Apenas referência textual; os arquivos .uasset não estão aqui.)
-- `BP_Projectile` — projétil (“cannonball”) usado para empurrar/derrubar props.
-- `BP_BarrelOrange` — barril com física (ex.: Simulate Physics + Mass).
-- `Main.umap` — mapa de teste com os props organizados.
+## Blueprints/itens do estudo (referência textual)
+- `BP_Projectile` — projétil (“cannonball”) para empurrar/derrubar.
+- `BP_BarrelOrange` — barril com física (Simulate Physics + Mass).
+- `Main.umap` — mapa de teste/organização do cenário.
 
-## Dependência externa (Fab / Marketplace)
-Para abrir/rodar localmente, você precisa adicionar o pacote **gratuito** abaixo ao **seu** projeto:
-- **Industry Props Pack 6** (autor: *SilverTM*, Fab):  
+## Dependência de conteúdo (Fab / Marketplace)
+Este repositório **não inclui assets** (licença).  
+Para rodar localmente, **adicione ao seu projeto** o pacote **gratuito** abaixo no **Fab**:
+
+- **Industry Props Pack 6** — autor *SilverTM* (Fab):  
   https://www.fab.com/listings/b5603e44-e1b0-4346-9c3d-04887aa9f87d
 
-> Este repositório **não inclui** os assets do Marketplace/Fab por razões de licença.  
-> Baixe-os pelo **Epic Games Launcher** (Vault) ou **Fab** dentro do UE.
+> Baixe via **Epic Games Launcher (Vault)** ou **Window → Fab** dentro do UE5.
 
 ## Como reproduzir (UE 5.6)
 1. Instale **Unreal Engine 5.6**.
-2. Crie um projeto “First Person (Blueprint)” **ou** abra seu projeto de estudos.
-3. **Adicione** o pacote *Industry Props Pack 6*:
-   - **Epic Games Launcher → Biblioteca → Vault** → *Industry Props Pack 6* → **Add to Project**  
-   **ou**  
-   - No editor: **Window → Fab** → *My Items* → pesquise *Industry Props Pack 6* → **Add**.
-4. Monte o cenário com os props (barris/caixas), ative **Simulate Physics** nos que desejar e use seu `BP_Projectile` para testes (disparo/impulso).
+2. Crie um projeto “First Person (Blueprint)” ou abra o seu projeto de estudos.
+3. **Adicione** o *Industry Props Pack 6* (Launcher → Vault → Add to Project **ou** Window → Fab → My Items → Add).
+4. Monte o cenário com os props (barris/caixas), ative **Simulate Physics** nos desejados e teste o `BP_Projectile`.
 
-## Roadmap (próximos passos)
+## Roadmap
 - HUD (munição/score) via UMG.
-- Reset/Restart do level (botão/tecla).
-- Versão **C++** do lançador de projéteis (projeto paralelo).
+- Reset/Restart do level (tecla/botão).
+- Versão **C++** do lançador (projeto paralelo).
 
 ## Observações de licença
-- Nenhum `.uasset/.umap` de Marketplace/Fab está neste repo.  
-- Este repo é **educacional/portfólio** e contém apenas **textos**/instruções.
+- Sem `.uasset/.umap` de Fab/Marketplace neste repo.
+- Repositório público de **portfólio/estudo** (texto-only).
 
 ## Meta
 - Unreal Engine: **5.6**
-- Plataforma de desenvolvimento: Windows
+- Plataforma: Windows
